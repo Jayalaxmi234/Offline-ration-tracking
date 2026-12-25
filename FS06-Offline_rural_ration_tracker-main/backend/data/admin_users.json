@@ -1,0 +1,44 @@
+{
+  "admin": {
+    "_id": "admin",
+    "name": "State Administrator",
+    "role": "STATE_ADMIN",
+    "password_hash": "$2b$10$0lGgH.XrX2B9gSwFfaeh/OHaOArTSCWo14SLw.Y.iNvNNW5J6Vg5K",
+    "isActive": true,
+    "created_at": "2026-10-23T16:33:02.724Z",
+    "_rev": "1-mvl6v4zx"
+  },
+  "shri_admin": {
+    "_id": "shri_admin",
+    "name": "Shri (State Admin)",
+    "role": "STATE_ADMIN",
+    "password_hash": "$2b$10$aoP4jVtuE5RIeCNX84Zg0uzc6.P9eINJCXbf3BbaMUEOqeQ2X6LJS",
+    "isActive": true,
+    "created_at": "2026-10-23T16:33:02.735Z",
+    "_rev": "1-mvl6v4zz"
+  },
+  "dist_hubli_central": {
+    "_id": "dist_hubli_central",
+    "name": "Ramesh (Hubli Central Dist)",
+    "role": "DISTRIBUTOR",
+    "district": "Dharwad",
+    "assignedVillage": "Hubli Central",
+    "assignedLocation": "Hubli Central (Dharwad)",
+    "password_hash": "$2b$10$YN9pMFghIT/wOzURa/Y4jeYAHC1bj4GX/2vzVv4WWSL4W7ny0Hd4S",
+    "isActive": true,
+    "created_at": "2026-10-23T16:33:02.735Z",
+    "_rev": "1-mvl6v4zz"
+  },
+  "village_dist": {
+    "_id": "village_dist",
+    "name": "Local Village Distributor",
+    "role": "DISTRIBUTOR",
+    "district": "Dharwad",
+    "assignedVillage": "Hubli Central",
+    "assignedLocation": "Hubli Central (Dharwad)",
+    "password_hash": "$2b$10$aoP4jVtuE5RIeCNX84Zg0uzc6.P9eINJCXbf3BbaMUEOqeQ2X6LJS",
+    "isActive": true,
+    "created_at": "2026-10-23T16:33:02.736Z",
+    "_rev": "1-mvl6v500"
+  }
+}

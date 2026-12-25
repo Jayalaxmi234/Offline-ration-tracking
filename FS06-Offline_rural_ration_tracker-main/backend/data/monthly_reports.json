@@ -1,0 +1,136 @@
+{
+  "report_Hubli Central_11_2026_1793513716525": {
+    "_id": "report_Hubli Central_11_2026_1793513716525",
+    "month": 11,
+    "year": 2026,
+    "village": "Hubli Central",
+    "district": "Dharwad",
+    "distributorUsername": "dist_hubli_central",
+    "received": {
+      "rice": 0,
+      "wheat": 0,
+      "dal": 0,
+      "jowar": 0
+    },
+    "distributed": {
+      "rice": 0,
+      "wheat": 0,
+      "dal": 0,
+      "jowar": 0
+    },
+    "remaining": {
+      "rice": 0,
+      "wheat": 0,
+      "dal": 0,
+      "jowar": 0
+    },
+    "beneficiaries": [],
+    "totalBeneficiaries": 0,
+    "totalDistributed": 0,
+    "totalReceived": 0,
+    "generatedAt": "2026-11-01T06:15:11.650Z",
+    "receivedAt": "2026-11-01T06:15:16.525Z",
+    "_rev": "1-mvxfrcj2"
+  },
+  "report_Hubli Central_11_2026_1793514452995": {
+    "_id": "report_Hubli Central_11_2026_1793514452995",
+    "month": 11,
+    "year": 2026,
+    "village": "Hubli Central",
+    "district": "Dharwad",
+    "distributorUsername": "dist_hubli_central",
+    "received": {
+      "rice": 0,
+      "wheat": 0,
+      "dal": 0,
+      "jowar": 0
+    },
+    "distributed": {
+      "rice": 15,
+      "wheat": 6,
+      "dal": 1.5,
+      "jowar": 3
+    },
+    "remaining": {
+      "rice": 0,
+      "wheat": 0,
+      "dal": 0,
+      "jowar": 0
+    },
+    "beneficiaries": [
+      {
+        "rationCardId": "RC-HUB-001",
+        "headName": "Suresh Patil (ಸುರೇಶ್ ಪಾಟೀಲ್)",
+        "member": "Suresh Patil",
+        "grains": {
+          "rice": 15,
+          "wheat": 6,
+          "dal": 1.5,
+          "jowar": 3
+        }
+      }
+    ],
+    "totalBeneficiaries": 1,
+    "totalDistributed": 25.5,
+    "totalReceived": 0,
+    "generatedAt": "2026-11-01T06:26:54.538Z",
+    "receivedAt": "2026-11-01T06:27:32.995Z",
+    "_rev": "1-mvxg74sj"
+  },
+  "report_Hubli Central_11_2026_1793515073963": {
+    "_id": "report_Hubli Central_11_2026_1793515073963",
+    "month": 11,
+    "year": 2026,
+    "village": "Hubli Central",
+    "district": "Dharwad",
+    "distributorUsername": "dist_hubli_central",
+    "received": {
+      "rice": 0,
+      "wheat": 0,
+      "dal": 0,
+      "jowar": 0
+    },
+    "distributed": {
+      "rice": 25,
+      "wheat": 10,
+      "dal": 2.5,
+      "jowar": 5
+    },
+    "remaining": {
+      "rice": 0,
+      "wheat": 0,
+      "dal": 0,
+      "jowar": 0
+    },
+    "beneficiaries": [
+      {
+        "rationCardId": "RC-HUB-001",
+        "headName": "Suresh Patil (ಸುರೇಶ್ ಪಾಟೀಲ್)",
+        "member": "Suresh Patil",
+        "grains": {
+          "rice": 15,
+          "wheat": 6,
+          "dal": 1.5,
+          "jowar": 3
+        }
+      },
+      {
+        "rationCardId": "RC-HUB-002",
+        "headName": "Kavita Sharma (ಕವಿತಾ ಶರ್ಮಾ)",
+        "member": "Kavita Sharma",
+        "grains": {
+          "rice": 10,
+          "wheat": 4,
+          "dal": 1,
+          "jowar": 2
+        }
+      }
+    ],
+    "totalBeneficiaries": 2,
+    "totalDistributed": 42.5,
+    "totalReceived": 0,
+    "generatedAt": "2026-11-01T06:37:33.727Z",
+    "receivedAt": "2026-11-01T06:37:53.963Z",
+    "_rev": "1-mvxgkfxn"
+  }
+}

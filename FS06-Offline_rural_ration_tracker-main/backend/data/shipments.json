@@ -1,0 +1,54 @@
+{
+  "ship_001": {
+    "_id": "ship_001",
+    "grainType": "rice",
+    "quantity": 2000,
+    "fromLocation": "Central Warehouse (Dharwad)",
+    "toVillage": "Hubli Central",
+    "toDistrict": "Dharwad",
+    "status": "DELIVERED",
+    "deliveryDate": "2026-10-23",
+    "createdAt": "2026-10-23T16:33:02.758Z",
+    "updatedAt": "2026-10-23T16:33:02.758Z",
+    "_rev": "1-mvl6v50m"
+  },
+  "ship_002": {
+    "_id": "ship_002",
+    "grainType": "wheat",
+    "quantity": 1000,
+    "fromLocation": "Central Warehouse (Dharwad)",
+    "toVillage": "Hubli Central",
+    "toDistrict": "Dharwad",
+    "status": "DELIVERED",
+    "deliveryDate": "2026-10-23",
+    "createdAt": "2026-10-23T16:33:02.758Z",
+    "updatedAt": "2026-10-23T16:33:02.758Z",
+    "_rev": "1-mvl6v50n"
+  },
+  "ship_003": {
+    "_id": "ship_003",
+    "grainType": "dal",
+    "quantity": 400,
+    "fromLocation": "Central Warehouse (Dharwad)",
+    "toVillage": "Hubli Central",
+    "toDistrict": "Dharwad",
+    "status": "DELIVERED",
+    "deliveryDate": "2026-10-23",
+    "createdAt": "2026-10-23T16:33:02.758Z",
+    "updatedAt": "2026-10-23T16:33:02.758Z",
+    "_rev": "1-mvl6v50o"
+  },
+  "ship_004": {
+    "_id": "ship_004",
+    "grainType": "jowar",
+    "quantity": 300,
+    "fromLocation": "Central Warehouse (Dharwad)",
+    "toVillage": "Hubli Central",
+    "toDistrict": "Dharwad",
+    "status": "DELIVERED",
+    "deliveryDate": "2026-10-23",
+    "createdAt": "2026-10-23T16:33:02.758Z",
+    "updatedAt": "2026-10-23T16:33:02.758Z",
+    "_rev": "1-mvl6v50p"
+  }
+}

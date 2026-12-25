@@ -1,0 +1,113 @@
+{
+  "RC-HUB-001": {
+    "_id": "RC-HUB-001",
+    "cardNumber": "RC-HUB-001",
+    "headName": "Suresh Patil (ಸುರೇಶ್ ಪಾಟೀಲ್)",
+    "district": "Dharwad",
+    "taluk": "Hubli Urban",
+    "village": "Hubli Central",
+    "cardType": "BPL / Antyodaya",
+    "monthlyEntitlementKg": 35,
+    "status": "ACTIVE",
+    "members": [
+      {
+        "name": "Suresh Patil",
+        "age": "45",
+        "aadhaar": "XXXX-XXXX-1234",
+        "alive": true,
+        "relation": "Head"
+      },
+      {
+        "name": "Sunita Patil",
+        "age": "40",
+        "aadhaar": "XXXX-XXXX-1235",
+        "alive": true,
+        "relation": "Spouse"
+      },
+      {
+        "name": "Ravi Patil",
+        "age": "15",
+        "aadhaar": "XXXX-XXXX-1236",
+        "alive": true,
+        "relation": "Son"
+      }
+    ],
+    "created_at": "2026-10-23T16:33:02.752Z",
+    "_rev": "3-mvl8e2m3",
+    "updated_at": "2026-10-23T17:15:45.723Z"
+  },
+  "RC-HUB-002": {
+    "_id": "RC-HUB-002",
+    "cardNumber": "RC-HUB-002",
+    "headName": "Kavita Sharma (ಕವಿತಾ ಶರ್ಮಾ)",
+    "district": "Dharwad",
+    "taluk": "Hubli Urban",
+    "village": "Hubli Central",
+    "cardType": "BPL",
+    "monthlyEntitlementKg": 20,
+    "status": "ACTIVE",
+    "members": [
+      {
+        "name": "Kavita Sharma",
+        "age": "50",
+        "aadhaar": "XXXX-XXXX-2234",
+        "alive": true,
+        "relation": "Head"
+      },
+      {
+        "name": "Amit Sharma",
+        "age": "22",
+        "aadhaar": "XXXX-XXXX-2235",
+        "alive": true,
+        "relation": "Son"
+      }
+    ],
+    "created_at": "2026-10-23T16:33:02.752Z",
+    "_rev": "3-mvl8e3ql",
+    "updated_at": "2026-10-23T17:15:47.181Z"
+  },
+  "RC-HUB-003": {
+    "_id": "RC-HUB-003",
+    "cardNumber": "RC-HUB-003",
+    "headName": "Basavaraj Bommai (ಬಸವರಾಜ್)",
+    "district": "Dharwad",
+    "taluk": "Hubli Urban",
+    "village": "Hubli Central",
+    "cardType": "Antyodaya",
+    "monthlyEntitlementKg": 40,
+    "status": "ACTIVE",
+    "members": [
+      {
+        "name": "Basavaraj Bommai",
+        "age": "58",
+        "aadhaar": "XXXX-XXXX-3341",
+        "alive": true,
+        "relation": "Head"
+      },
+      {
+        "name": "Shanta Bommai",
+        "age": "52",
+        "aadhaar": "XXXX-XXXX-3342",
+        "alive": true,
+        "relation": "Spouse"
+      },
+      {
+        "name": "Girish Bommai",
+        "age": "26",
+        "aadhaar": "XXXX-XXXX-3343",
+        "alive": true,
+        "relation": "Son"
+      },
+      {
+        "name": "Pooja Bommai",
+        "age": "24",
+        "aadhaar": "XXXX-XXXX-3344",
+        "alive": true,
+        "relation": "Daughter"
+      }
+    ],
+    "created_at": "2026-10-23T16:33:02.752Z",
+    "_rev": "3-mvl8e4o9",
+    "updated_at": "2026-10-23T17:15:48.392Z"
+  }
+}

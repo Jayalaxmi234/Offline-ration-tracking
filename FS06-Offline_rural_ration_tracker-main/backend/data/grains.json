@@ -1,0 +1,46 @@
+{
+  "rice": {
+    "_id": "rice",
+    "name": "Rice (ಅಕ್ಕಿ)",
+    "unit": "kg",
+    "reorderLevel": 500,
+    "currentStock": 8000,
+    "totalPurchased": 8000,
+    "pricePerUnit": 3,
+    "lastPurchaseDate": "2026-10-23",
+    "_rev": "1-mvl6v50c"
+  },
+  "wheat": {
+    "_id": "wheat",
+    "name": "Wheat (ಗೋಧಿ)",
+    "unit": "kg",
+    "reorderLevel": 500,
+    "currentStock": 5000,
+    "totalPurchased": 5000,
+    "pricePerUnit": 2,
+    "lastPurchaseDate": "2026-10-23",
+    "_rev": "1-mvl6v50c"
+  },
+  "dal": {
+    "_id": "dal",
+    "name": "Dal (ತೊಗರಿ ಬೇಳೆ)",
+    "unit": "kg",
+    "reorderLevel": 200,
+    "currentStock": 2000,
+    "totalPurchased": 2000,
+    "pricePerUnit": 5,
+    "lastPurchaseDate": "2026-10-23",
+    "_rev": "1-mvl6v50d"
+  },
+  "jowar": {
+    "_id": "jowar",
+    "name": "Jowar (ಜೋಳ)",
+    "unit": "kg",
+    "reorderLevel": 200,
+    "currentStock": 1500,
+    "totalPurchased": 1500,
+    "pricePerUnit": 2,
+    "lastPurchaseDate": "2026-10-23",
+    "_rev": "1-mvl6v50e"
+  }
+}
